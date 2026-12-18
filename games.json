@@ -1,0 +1,1249 @@
+[
+ {
+  "name": "Fliptoons",
+  "min": 2,
+  "max": 4,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Deckbuilding",
+   "Competitivo Chill",
+   "Classic",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Regicide",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Cooperative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Tend",
+  "min": 2,
+  "max": 4,
+  "minutes": 90,
+  "weight": "Medium",
+  "setup": "Hard",
+  "tags": [
+   "Flip and Write",
+   "Simultaneous",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Defenders of the Wild",
+  "min": 2,
+  "max": 4,
+  "minutes": 120,
+  "weight": "Medium",
+  "setup": "Hard",
+  "tags": [
+   "Cooperative",
+   "Tense",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Pagan: Fate of Roanoke",
+  "min": 2,
+  "max": 2,
+  "minutes": 60,
+  "weight": "Hard",
+  "setup": "Medium",
+  "tags": [
+   "Duel",
+   "Asymmetric",
+   "Deduction"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Earthborne Rangers",
+  "min": 2,
+  "max": 2,
+  "minutes": 240,
+  "weight": "Very Hard",
+  "setup": "Hard",
+  "tags": [
+   "Campaign",
+   "Cooperative",
+   "Narrative",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Lost Cities",
+  "min": 2,
+  "max": 2,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Duel",
+   "Classic",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Sherlock Holmes: Consulting Detective",
+  "min": 2,
+  "max": 2,
+  "minutes": 240,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Cooperative",
+   "Narrative",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Time to Panic",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Cooperative",
+   "Pretty",
+   "Tense"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Tag Team",
+  "min": 2,
+  "max": 2,
+  "minutes": 15,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Duel",
+   "Asymmetric",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Corps of Discovery",
+  "min": 2,
+  "max": 4,
+  "minutes": 60,
+  "weight": "Hard",
+  "setup": "Medium",
+  "tags": [
+   "Cooperative",
+   "Deduction",
+   "Tense"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Perspectives",
+  "min": 3,
+  "max": 4,
+  "minutes": 60,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Cooperative",
+   "Deduction"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Mistborn: The Deckbuilding Game",
+  "min": 2,
+  "max": 4,
+  "minutes": 60,
+  "weight": "Medium",
+  "setup": "Medium",
+  "tags": [
+   "Deckbuilding",
+   "Cooperative",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Inhuman Conditions",
+  "min": 2,
+  "max": 9,
+  "minutes": 10,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Deduction",
+   "Thematic",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Arkham Horror",
+  "min": 2,
+  "max": 4,
+  "minutes": 240,
+  "weight": "Very Hard",
+  "setup": "Hard",
+  "tags": [
+   "Campaign",
+   "Cooperative",
+   "Thematic",
+   "Narrative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Eternal Decks",
+  "min": 2,
+  "max": 4,
+  "minutes": 45,
+  "weight": "Medium",
+  "setup": "Hard",
+  "tags": [
+   "Cooperative",
+   "Trick taking",
+   "Pretty",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "War Story: Occupied France",
+  "min": 2,
+  "max": 3,
+  "minutes": 60,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Cooperative",
+   "Tense",
+   "Campaign"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Spirit Island",
+  "min": 2,
+  "max": 4,
+  "minutes": 120,
+  "weight": "Hard",
+  "setup": "Hard",
+  "tags": [
+   "Cooperative",
+   "Asymmetric"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Fromage",
+  "min": 2,
+  "max": 4,
+  "minutes": 45,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Worker Placement",
+   "Competitivo Chill",
+   "Simultaneous",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "For All Mankind",
+  "min": 4,
+  "max": 4,
+  "minutes": 75,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Negotiation",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The Search for Lost Species",
+  "min": 2,
+  "max": 4,
+  "minutes": 75,
+  "weight": "Hard",
+  "setup": "Medium",
+  "tags": [
+   "Deduction",
+   "Thematic",
+   "Classic",
+   "Competitivo Chill"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The Lost Ruins of Arnak",
+  "min": 2,
+  "max": 4,
+  "minutes": 60,
+  "weight": "Hard",
+  "setup": "Medium",
+  "tags": [
+   "Worker Placement",
+   "Competitivo Chill",
+   "Exploration",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The King is Dead",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Area Control",
+   "Thematic",
+   "Tense"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Sky Team",
+  "min": 2,
+  "max": 2,
+  "minutes": 20,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Cooperative",
+   "Classic",
+   "Tense"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Lord of the Rings: Duel for Middle Earth",
+  "min": 2,
+  "max": 2,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Duel",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Bomb Busters",
+  "min": 2,
+  "max": 5,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Cooperative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The Lord of the Rings Trick Taking Game",
+  "min": 2,
+  "max": 4,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Campaign",
+   "Trick taking",
+   "Cooperative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "A Wild Venture",
+  "min": 2,
+  "max": 2,
+  "minutes": 40,
+  "weight": "Medium",
+  "setup": "Medium",
+  "tags": [
+   "Competitivo Chill",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Sail",
+  "min": 2,
+  "max": 2,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Cooperative",
+   "Trick taking"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Spots",
+  "min": 2,
+  "max": 4,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Push your luck",
+   "Competitivo Chill",
+   "Pretty",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Monikers",
+  "min": 2,
+  "max": 12,
+  "minutes": 30,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Party",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Harmonies",
+  "min": 2,
+  "max": 4,
+  "minutes": 45,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Drafting",
+   "Competitivo Chill",
+   "Pretty",
+   "Tile Laying"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Sagrada",
+  "min": 2,
+  "max": 4,
+  "minutes": 45,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Drafting",
+   "Competitivo Chill"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Cascadia",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Drafting",
+   "Competitivo Chill",
+   "Pretty",
+   "Tile Laying"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Let's Go! to Japan",
+  "min": 2,
+  "max": 4,
+  "minutes": 45,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Drafting",
+   "Competitivo Chill",
+   "Thematic",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "One Night Ultimate Werewolf",
+  "min": 3,
+  "max": 10,
+  "minutes": 10,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Social Deduction",
+   "Party",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The Coil",
+  "min": 2,
+  "max": 5,
+  "minutes": 45,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Area Majority"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Ticket to Ride: Europe",
+  "min": 2,
+  "max": 5,
+  "minutes": 60,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Set Collection",
+   "Competitivo Chill"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Deep Regrets",
+  "min": 2,
+  "max": 5,
+  "minutes": 75,
+  "weight": "Medium",
+  "setup": "Medium",
+  "tags": [
+   "Push your luck",
+   "Competitivo Chill",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "La Cuenta",
+  "min": 5,
+  "max": 8,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Party",
+   "Filler",
+   "Pretty",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Thunder Road Vendetta",
+  "min": 3,
+  "max": 4,
+  "minutes": 60,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Race",
+   "Mean",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Iberia",
+  "min": 2,
+  "max": 5,
+  "minutes": 75,
+  "weight": "Medium",
+  "setup": "Hard",
+  "tags": [
+   "Cooperative",
+   "Set Collection"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Mind MGMT",
+  "min": 2,
+  "max": 5,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "One vs Many",
+   "Deduction",
+   "Hidden Movement"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Wondrous Creatures",
+  "min": 2,
+  "max": 4,
+  "minutes": 90,
+  "weight": "Hard",
+  "setup": "Medium",
+  "tags": [
+   "Worker Placement",
+   "Competitivo Chill",
+   "Euro"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Unconscious Mind",
+  "min": 2,
+  "max": 4,
+  "minutes": 180,
+  "weight": "Very Hard",
+  "setup": "Very Hard",
+  "tags": [
+   "Worker Placement",
+   "Pretty",
+   "Euro"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Mision Cumplida",
+  "min": 2,
+  "max": 4,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Cooperative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Sea Salt & Paper",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Set Collection",
+   "Competitivo Chill",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Sleeping Gods: Distant Skies",
+  "min": 2,
+  "max": 4,
+  "minutes": 240,
+  "weight": "Hard",
+  "setup": "Very Hard",
+  "tags": [
+   "Campaign",
+   "Cooperative",
+   "Narrative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The Gang",
+  "min": 3,
+  "max": 6,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Cooperative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Canvas",
+  "min": 2,
+  "max": 5,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Competitivo Chill"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Micro Macro: Crime City",
+  "min": 2,
+  "max": 4,
+  "minutes": 15,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Deduction",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Coup",
+  "min": 3,
+  "max": 6,
+  "minutes": 10,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Bluffing",
+   "Party",
+   "Mean"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Chartae",
+  "min": 2,
+  "max": 2,
+  "minutes": 10,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Duel",
+   "Tile Laying"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Agent Avenue",
+  "min": 2,
+  "max": 2,
+  "minutes": 10,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Duel",
+   "Deduction"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Flip 7",
+  "min": 3,
+  "max": 18,
+  "minutes": 10,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Push your luck",
+   "Party"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Diplomacy",
+  "min": 6,
+  "max": 7,
+  "minutes": 360,
+  "weight": "Very Hard",
+  "setup": "Hard",
+  "tags": [
+   "Area Control",
+   "Negotiation",
+   "Mean",
+   "Tense"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Orapa Mine",
+  "min": 2,
+  "max": 2,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Duel",
+   "Deduction"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Tranquility",
+  "min": 2,
+  "max": 4,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Cooperative",
+   "Tile Laying"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Timeline Twist",
+  "min": 2,
+  "max": 5,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Cooperative"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Long Shot: The Dice Game",
+  "min": 2,
+  "max": 8,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Push your luck",
+   "Betting",
+   "Party",
+   "Flip and Write"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Moon Colony Bloodbath",
+  "min": 2,
+  "max": 5,
+  "minutes": 60,
+  "weight": "Medium",
+  "setup": "Medium",
+  "tags": [
+   "Engine-Building",
+   "Competitivo Chill",
+   "Simultaneous",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Obsession",
+  "min": 2,
+  "max": 4,
+  "minutes": 90,
+  "weight": "Hard",
+  "setup": "Medium",
+  "tags": [
+   "Euro",
+   "Worker Placement",
+   "Thematic",
+   "Competitivo Chill"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Daybreak",
+  "min": 2,
+  "max": 4,
+  "minutes": 90,
+  "weight": "Hard",
+  "setup": "Hard",
+  "tags": [
+   "Cooperative",
+   "Thematic",
+   "Pretty",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Fiptown",
+  "min": 2,
+  "max": 4,
+  "minutes": 45,
+  "weight": "Medium",
+  "setup": "Easy",
+  "tags": [
+   "Flip and Write"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Fiction",
+  "min": 2,
+  "max": 8,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Deduction",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Harry Potter Trivial Pursuit",
+  "min": 2,
+  "max": 8,
+  "minutes": 45,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Trivia"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Skull",
+  "min": 3,
+  "max": 6,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Bluffing",
+   "Party",
+   "Mean"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Ito",
+  "min": 2,
+  "max": 10,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Party"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Air, Land, and Sea: Critters at War",
+  "min": 2,
+  "max": 2,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Duel",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Barbecubes",
+  "min": 2,
+  "max": 6,
+  "minutes": 10,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Party",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Citadels",
+  "min": 2,
+  "max": 8,
+  "minutes": 45,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Bluffing",
+   "Social Deduction",
+   "Party",
+   "Mean"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Hint",
+  "min": 4,
+  "max": 10,
+  "minutes": 45,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Party"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Jaipur",
+  "min": 2,
+  "max": 2,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Set Collection",
+   "Duel"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Ark Nova",
+  "min": 2,
+  "max": 10,
+  "minutes": 180,
+  "weight": "Very Hard",
+  "setup": "Very Hard",
+  "tags": [
+   "Euro",
+   "Thematic",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Hare and tortoise",
+  "min": 2,
+  "max": 6,
+  "minutes": 45,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Race"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Nippon: Zaibatsu",
+  "min": 2,
+  "max": 4,
+  "minutes": 120,
+  "weight": "Very Hard",
+  "setup": "Hard",
+  "tags": [
+   "Worker Placement",
+   "Euro",
+   "Area Control",
+   "Thematic",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Codex Naturalis",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Easy",
+  "setup": "Easy",
+  "tags": [
+   "Competitivo Chill",
+   "Tile Laying",
+   "Drafting",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "The Glasgow Train Robbery",
+  "min": 2,
+  "max": 2,
+  "minutes": 45,
+  "weight": "Medium",
+  "setup": "Hard",
+  "tags": [
+   "Cooperative",
+   "Tense"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Pickomino",
+  "min": 2,
+  "max": 7,
+  "minutes": 30,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Push your luck",
+   "Filler",
+   "Classic"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "dnup",
+  "min": 2,
+  "max": 5,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Hand Hanagement",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Petiquette",
+  "min": 2,
+  "max": 6,
+  "minutes": 20,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Filler",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Scout",
+  "min": 2,
+  "max": 5,
+  "minutes": 20,
+  "weight": "Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Hand Hanagement",
+   "Filler"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Kronologic: Paris",
+  "min": 2,
+  "max": 4,
+  "minutes": 30,
+  "weight": "Very Easy",
+  "setup": "Very Easy",
+  "tags": [
+   "Deduction",
+   "Hidden Movement"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Turing Machine",
+  "min": 2,
+  "max": 4,
+  "minutes": 20,
+  "weight": "Medium",
+  "setup": "Hard",
+  "tags": [
+   "Deduction",
+   "Pretty"
+  ],
+  "bgg": "",
+  "image": ""
+ },
+ {
+  "name": "Jisogi",
+  "min": 2,
+  "max": 4,
+  "minutes": 90,
+  "weight": "Medium",
+  "setup": "Medium",
+  "tags": [
+   "Worker Placement",
+   "Euro",
+   "Pretty",
+   "Thematic"
+  ],
+  "bgg": "",
+  "image": ""
+ }
+]

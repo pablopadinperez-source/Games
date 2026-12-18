@@ -1,0 +1,6 @@
+[
+{"q":"How many people are playing?","a":[{"l":"Just 2 of us","players":2},{"l":"3 players","players":3},{"l":"4 players","players":4},{"l":"5 or more","players":5}]},
+{"q":"How much time do you have?","a":[{"l":"About 20 minutes","maxTime":20},{"l":"Around an hour","maxTime":60},{"l":"A couple of hours","maxTime":120},{"l":"All evening","maxTime":999}]},
+{"q":"How tricky should it be?","a":[{"l":"Easy to learn","weights":["Very Easy","Easy"]},{"l":"Some thinking","weights":["Medium"]},{"l":"A real brain-burner","weights":["Hard","Very Hard"]},{"l":"Surprise me"}]},
+{"q":"What kind of game?","a":[{"l":"Teaming up (co-op)","tags":["Cooperative"]},{"l":"Chill competition","tags":["Competitivo Chill"]},{"l":"Head to head","tags":["Duel"]},{"l":"Party / social","tags":["Party","Social Deduction"]},{"l":"A story","tags":["Narrative","Campaign","Thematic"]},{"l":"Surprise me"}]}
+]
